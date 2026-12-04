@@ -2,19 +2,18 @@
 
 <div align="center">
   
-<img src="https://github.com/fernandosserra/fernandosserra/blob/main/lofi_me.jpg?raw=true" />
+<img src="https://github.com/fernandosserra/fernandosserra/blob/main/lofi_me.jpg?raw=true" alt="Foto de Fernando" />
 
-[![Gmail](https://img.shields.io/twitter/url?label=email&logo=gmail&style=social&url=http%3A%2F%2Fmailto%3Asiegrfried7%40gmail.com)](mailto:siegrfried@gmail.com)
+[![Email](https://img.shields.io/badge/email-Gmail-D14836?logo=gmail&logoColor=white)](mailto:siegrfried@gmail.com)
 [![Twitter: siegfrito](https://img.shields.io/twitter/follow/siegfrito?style=social)](https://twitter.com/siegfrito)
 [![Linkedin: fernandosserra](https://img.shields.io/badge/-fernandosserra-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/fernandosserra/)](https://www.linkedin.com/in/fernandosserra/)
 [![GitHub: fernandosserra](https://img.shields.io/github/followers/fernandosserra?label=follow&style=social)](https://github.com/fernandosserra)
 [![Medium: Siegrfried](https://img.shields.io/badge/Medium-gray?logo=medium&logoColor=white)](https://medium.com/@siegrfried)
-[![Static Badge](https://img.shields.io/badge/Dev.To-black?logo=devdotto&logoColor=white)
-](https://dev.to/fernandosserra)
+[![Dev.to](https://img.shields.io/badge/Dev.to-black?logo=devdotto&logoColor=white)](https://dev.to/fernandosserra)
 </div>
 
 
-<h2 align="center">Quem é o Fernando? / Who is Fernando? <br></h2>
+<h2 align="center">Quem é o Fernando? / Who is Fernando?</h2>
 <div align="left">
 
 <h3 align="left">PT-Br</h3>
@@ -35,14 +34,7 @@ I am passionate about computing, poetry, games, and learning about other culture
 
 </div>
 
-<h2 align="center">Stats</h2>
-
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=fernandosserra&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandosserra&layout=compact&langs_count=7&theme=dark"/>
-</div>
-
-<h3 align="center">Estudando atualmente / Currently studying</h3>
+<h3 align="center">Áreas de interesse / Areas of interest</h3>
 
 <div align="center">
 
@@ -59,20 +51,20 @@ I am passionate about computing, poetry, games, and learning about other culture
 
 </div>
 
-<h3 align="center">Curiosidades sobre mim</h3>
+<h3 align="center">Sobre mim / About me</h3>
 <div align="left">
 
-Eu mantenho um podcast de poesia, gastronomia e cultura, chamado: [Poesia de Cozinha](https://poesiadecozinha.wordpress.com)
+Eu mantenho um podcast sobre poesia, gastronomia e cultura chamado [Poesia de Cozinha](https://poesiadecozinha.wordpress.com).
 
-Gosto de escrever artigos para ajudar as pessoas, atualmente publico em Português no [Medium](https://siegrfried.medium.com)
+Gosto de escrever artigos para ajudar as pessoas; atualmente, publico em português no [Medium](https://siegrfried.medium.com).
 
-Sou casado, gosto de conhecer coisas e pessoas novas, tenho muito interesse em atuar como desenvolvedor e meu grande objetivo é tornar a tecnologia mais humana e desenvolver programas que sejam bons exemplos de acessibilidade.</div>
-<h3 align="center">My Trivia</h3>
+Sou casado, gosto de conhecer coisas e pessoas novas, tenho muito interesse em atuar como desenvolvedor e meu grande objetivo é tornar a tecnologia mais humana e desenvolver programas que sejam bons exemplos de acessibilidade.
+</div>
 <div align="left">
 
-I maintain a poetry, gastronomy and culture podcast called: [Poesia de Cozinha](https://poesiadecozinha.wordpress.com)
+I maintain a podcast about poetry, food, and culture called [Poesia de Cozinha](https://poesiadecozinha.wordpress.com).
 
-I like to write articles to help people, I currently publish in English on [Dev.To](https://dev.to/fernandosserra)
+I like writing articles to help people. I currently publish in English on [Dev.to](https://dev.to/fernandosserra).
 
-I am married, I like to know new things and people, I am very interested in working as a developer and my main objective is to make technology more human and to develop programs that are good examples of accessibility.
+I am married, enjoy discovering new things and meeting new people, and am interested in working as a developer. My main goal is to make technology more human and develop software that sets a good example of accessibility.
 </div>
